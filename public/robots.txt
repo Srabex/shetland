@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://veterinariashetland.com/sitemap.xml
